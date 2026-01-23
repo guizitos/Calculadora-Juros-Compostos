@@ -42,5 +42,15 @@ Onde:
 
 - [Flutter](https://flutter.dev/)  
 - [Dart](https://dart.dev/)  
-- [Device Preview](https://pub.dev/packages/device_preview) para simulação em diferentes dispositivos  
+- [Device Preview](https://pub.dev/packages/device_preview) para simulação em diferentes dispositivos
+
+## Demonstração
+
+Você pode assistir a uma demonstração do aplicativo no YouTube:  
+[Link do vídeo](## Demonstração
+
+Você pode assistir a uma demonstração do aplicativo no YouTube:  
+[Link do vídeo](https://youtu.be/k8nqJ3JRpME)
+
+
 
